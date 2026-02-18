@@ -1,0 +1,32 @@
+<?xml version="1.0" encoding="utf-8"?>
+<menu xmlns:android="http://schemas.android.com/apk/res/android">
+    <item
+        android:id="@+id/navigation_scanner"
+        android:enabled="true"
+        android:icon="@android:drawable/ic_menu_camera"
+        android:title="Scan" />
+
+    <item
+        android:id="@+id/navigation_home"
+        android:enabled="true"
+        android:icon="@android:drawable/ic_menu_view"
+        android:title="Home" />
+
+    <item
+        android:id="@+id/navigation_history"
+        android:enabled="true"
+        android:icon="@android:drawable/ic_menu_recent_history"
+        android:title="@string/history" />
+
+    <item
+        android:id="@+id/navigation_favorites"
+        android:enabled="true"
+        android:icon="@android:drawable/star_big_on"
+        android:title="@string/favorites" />
+
+    <item
+        android:id="@+id/navigation_profile"
+        android:enabled="true"
+        android:icon="@android:drawable/ic_menu_myplaces"
+        android:title="Profile" />
+</menu>

@@ -1,0 +1,35 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- AMOLED Dark Mode - Pure Black Background -->
+    <color name="background">#000000</color>
+
+    <!-- Primary Colors (slightly brighter for dark mode) -->
+    <color name="primary">#4DD0E1</color>
+    <color name="primary_dark">#00ACC1</color>
+    <color name="accent">#FF6E40</color>
+
+    <!-- Text Colors for Dark Mode -->
+    <color name="text_primary">#FFFFFF</color>
+    <color name="text_secondary">#B3B3B3</color>
+
+    <!-- Card Background (very dark gray, not pure black for contrast) -->
+    <color name="card_background">#121212</color>
+
+    <!-- Surface Colors -->
+    <color name="surface">#1E1E1E</color>
+    <color name="surface_variant">#2C2C2C</color>
+
+    <!-- Divider -->
+    <color name="divider">#333333</color>
+
+    <!-- Nutri-Score Colors (keep same) -->
+    <color name="nutri_a">#038141</color>
+    <color name="nutri_b">#85BB2F</color>
+    <color name="nutri_c">#FECB02</color>
+    <color name="nutri_d">#EE8100</color>
+    <color name="nutri_e">#E63E11</color>
+
+    <!-- White (for icons/text on dark backgrounds) -->
+    <color name="white">#FFFFFF</color>
+    <color name="black">#000000</color>
+</resources>
